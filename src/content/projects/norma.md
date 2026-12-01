@@ -10,5 +10,5 @@ industries: ["Tax Technology", "Artificial Intelligence"]
 url: "https://www.norma.com.br/"
 featured: true
 draft: false
-order: 2
+order: 4
 ---

@@ -2,12 +2,14 @@
 title: "ABCapital"
 client: "ABCapital"
 year: 2024
-role: "Webflow Development & Interaction Design"
-coverImage: "/projects/abcapital/cover.png"
-description: "Webflow development and interaction design for an alternative asset manager, with refined scroll animations and a clean, institutional visual experience."
-tags: ["Webflow Development", "Interaction Design"]
+role: "Development"
+coverImage: "/projects/abcapital/cover.webp"
+description: "Built in Webflow at Carthagos for an alternative asset manager: refined scroll animations and a clean, institutional experience."
+tags: ["Webflow", "GSAP", "Lenis", "Swiper"]
 industries: ["Finance", "Investment"]
 url: "https://www.abcapital.eu/"
 featured: true
-order: 10
+order: 6
+studio: "Carthagos"
+video: "/videos/works/abcapital.mp4"
 ---

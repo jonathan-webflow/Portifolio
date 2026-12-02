@@ -2,12 +2,14 @@
 title: "Blue Sierra"
 client: "Blue Sierra"
 year: 2026
-role: "Webflow Development"
-coverImage: "/projects/blue-sierra/cover.png"
-description: "Webflow development for a Bay Area landscape and hardscape company, featuring a dynamic project portfolio, custom interactions, and a quote request flow."
-tags: ["Webflow Development"]
+role: "Development"
+coverImage: "/projects/blue-sierra/cover.webp"
+description: "Built in Webflow at Carthagos for a Bay Area landscape and hardscape company: a dynamic project portfolio, custom interactions and a quote request flow."
+tags: ["Webflow", "GSAP", "Lenis", "Swiper"]
 industries: ["Landscaping", "Construction"]
-url: "https://blue-sierra-demo.webflow.io/"
+url: "https://www.bluesierracorp.com/"
 featured: true
-order: 9
+order: 12
+studio: "Carthagos"
+video: "/videos/works/blue-sierra.mp4"
 ---

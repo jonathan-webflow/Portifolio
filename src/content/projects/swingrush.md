@@ -4,11 +4,13 @@ client: "SwingRush"
 year: 2026
 role: "Front-end Development"
 coverImage: "/projects/swingrush/cover.webp"
-description: "Next.js development and interaction design for the world's first arena golf race, featuring bold visual storytelling, immersive layouts, and engaging interactions."
-tags: ["Next.js Development", "Front-end Development", "Interaction Design", "Creative Development"]
+description: "Independent Next.js and Sanity build for the world's first arena golf race, with bold visual storytelling, immersive layouts and an editable CMS."
+tags: ["Next.js", "Sanity", "Front-end Development"]
 industries: ["Sports & Entertainment", "Golf"]
-url: "https://www.swingrush.com/"
+url: "https://www.swingrushgolf.com/"
 featured: true
 draft: false
-order: 2
+order: 3
+studio: "Independent"
+video: "/videos/works/swingrush.mp4"
 ---

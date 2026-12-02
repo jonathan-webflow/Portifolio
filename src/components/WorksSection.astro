@@ -15,7 +15,10 @@ const works = sorted.map((entry, index) => ({
   tags: entry.data.tags,
   industries: entry.data.industries,
   client: entry.data.client,
-  link: entry.data.url ?? entry.data.caseStudyUrl ?? "#",
+  role: entry.data.role,
+  studio: entry.data.studio,
+  video: entry.data.video,
+  link: entry.data.status === "offline" ? null : (entry.data.url ?? entry.data.caseStudyUrl ?? null),
 }));
 
 const displayYear = works[0]?.year ?? "2025";
@@ -38,13 +41,27 @@ const displayYear = works[0]?.year ?? "2025";
                 >
                   <div class="works-detail_top">
                     <div class="works-detail_img-holder">
-                      <img
-                        src={work.imgSrc}
-                        loading="lazy"
-                        sizes={work.imgSizes}
-                        alt={work.name}
-                        class={work.imgClass}
-                      />
+                      {work.video ? (
+                        <video
+                          src={work.video}
+                          poster={work.video.replace(/\.mp4$/, '.jpg')}
+                          class={work.imgClass}
+                          muted
+                          loop
+                          playsinline
+                          preload="none"
+                          data-works-video
+                          aria-label={`${work.name}, site in use`}
+                        ></video>
+                      ) : (
+                        <img
+                          src={work.imgSrc}
+                          loading="lazy"
+                          sizes={work.imgSizes}
+                          alt={work.name}
+                          class={work.imgClass}
+                        />
+                      )}
                     </div>
                     <div class="work-detail_list">
                       <div class="work-detail_list-item">
@@ -57,7 +74,15 @@ const displayYear = works[0]?.year ?? "2025";
                       </div>
                       <div class="work-detail_list-item">
                         <div class="work-detail_list-left">
-                          <p class="works-p works-p--white">Tags</p>
+                          <p class="works-p works-p--white">My part</p>
+                        </div>
+                        <div class="work-detail_list-right">
+                          <p class="works-p">{work.studio ? `${work.role} · ${work.studio === "Independent" || work.studio === "In-house" ? work.studio : `at ${work.studio}`}` : work.role}</p>
+                        </div>
+                      </div>
+                      <div class="work-detail_list-item">
+                        <div class="work-detail_list-left">
+                          <p class="works-p works-p--white">Stack</p>
                         </div>
                         <div class="work-detail_list-right">
                           <div class="work-detail_list-tags">
@@ -90,21 +115,26 @@ const displayYear = works[0]?.year ?? "2025";
                     </div>
                   </div>
                   <div class="works-detail_bottom">
-                    <a
-                      href={work.link}
-                      target="_blank"
-                      class="works-button"
-                    >
-                      <div class="works-button__label">
-                        <span class="works-p works-p--white">Explore the website</span>
-                        <svg class="works-button__arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                          <path d="M7 17L17 7M8 7h9v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-                      </div>
-                      <div class="works-button__line">
-                        <span class="works-button__line-fill"></span>
-                      </div>
-                    </a>
+                    {work.link ? (
+                      <a
+                        href={work.link}
+                        target="_blank"
+                        rel="noopener"
+                        class="works-button"
+                      >
+                        <div class="works-button__label">
+                          <span class="works-p works-p--white">Explore the website</span>
+                          <svg class="works-button__arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M7 17L17 7M8 7h9v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                          </svg>
+                        </div>
+                        <div class="works-button__line">
+                          <span class="works-button__line-fill"></span>
+                        </div>
+                      </a>
+                    ) : (
+                      <p class="works-p works-offline">No longer live</p>
+                    )}
                   </div>
                 </div>
               ))}
@@ -147,13 +177,27 @@ const displayYear = works[0]?.year ?? "2025";
                     <div class="work-detail">
                       <div class="works-detail_top">
                         <div class="works-detail_img-holder">
-                          <img
-                            src={work.imgSrc}
-                            loading="lazy"
-                            sizes={work.imgSizes}
-                            alt={work.name}
-                            class={work.imgClass}
-                          />
+                          {work.video ? (
+                            <video
+                              src={work.video}
+                              poster={work.video.replace(/\.mp4$/, '.jpg')}
+                              class={work.imgClass}
+                              muted
+                              loop
+                              playsinline
+                              preload="none"
+                              data-works-video
+                              aria-label={`${work.name}, site in use`}
+                            ></video>
+                          ) : (
+                            <img
+                              src={work.imgSrc}
+                              loading="lazy"
+                              sizes={work.imgSizes}
+                              alt={work.name}
+                              class={work.imgClass}
+                            />
+                          )}
                         </div>
                         <div class="work-detail_list">
                           <div class="work-detail_list-item">
@@ -166,7 +210,15 @@ const displayYear = works[0]?.year ?? "2025";
                           </div>
                           <div class="work-detail_list-item">
                             <div class="work-detail_list-left">
-                              <p class="works-p works-p--white">Tags</p>
+                              <p class="works-p works-p--white">My part</p>
+                            </div>
+                            <div class="work-detail_list-right">
+                              <p class="works-p">{work.studio ? `${work.role} · ${work.studio === "Independent" || work.studio === "In-house" ? work.studio : `at ${work.studio}`}` : work.role}</p>
+                            </div>
+                          </div>
+                          <div class="work-detail_list-item">
+                            <div class="work-detail_list-left">
+                              <p class="works-p works-p--white">Stack</p>
                             </div>
                             <div class="work-detail_list-right">
                               <div class="work-detail_list-tags">
@@ -199,14 +251,19 @@ const displayYear = works[0]?.year ?? "2025";
                         </div>
                       </div>
                       <div class="works-detail_bottom">
-                        <a
-                          href={work.link}
-                          target="_blank"
-                          class="works-button"
-                        >
-                          <div class="works-p works-p--white">Explore the website</div>
-                          <div class="works-button__line"></div>
-                        </a>
+                        {work.link ? (
+                          <a
+                            href={work.link}
+                            target="_blank"
+                            rel="noopener"
+                            class="works-button"
+                          >
+                            <div class="works-p works-p--white">Explore the website</div>
+                            <div class="works-button__line"></div>
+                          </a>
+                        ) : (
+                          <p class="works-p works-offline">No longer live</p>
+                        )}
                       </div>
                     </div>
                   </div>
@@ -491,6 +548,22 @@ const displayYear = works[0]?.year ?? "2025";
 
   .works-p--white { color: var(--color-accent-contrast); }
 
+  .works-offline {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .works-offline::before {
+    content: "";
+    width: 0.4rem;
+    height: 0.4rem;
+    border-radius: 50%;
+    background-color: var(--color-text-muted);
+  }
+
   /* ── Mobile: hide accordion by default ── */
   .work_h2-case-wrapper.mobile { display: none; }
 
@@ -577,6 +650,41 @@ const displayYear = works[0]?.year ?? "2025";
 
     gsap.registerPlugin(ScrollTrigger);
 
+    // Só o projeto visível toca o seu loop; com movimento reduzido fica o pôster.
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let inView = false;
+    function syncVideo(scope: Element, active: boolean): void {
+      const video = scope.querySelector<HTMLVideoElement>('[data-works-video]');
+      if (!video) return;
+      if (active && inView && !reduceMotion) {
+        video.play().catch(() => {});
+      } else {
+        video.pause();
+      }
+    }
+
+    // Ao sair da seção, nenhum loop continua tocando fora da tela.
+    ScrollTrigger.create({
+      trigger: section,
+      start: 'top bottom',
+      end: 'bottom top',
+      onToggle: (self: { isActive: boolean }) => {
+        inView = self.isActive;
+        if (!inView) section.querySelectorAll<HTMLVideoElement>('[data-works-video]').forEach((v) => v.pause());
+      },
+    });
+
+    ScrollTrigger.create({
+      trigger: section,
+      start: 'top bottom',
+      once: true,
+      onEnter: () => {
+        const isDesktop = window.matchMedia('(min-width: 1025px)').matches;
+        const first = section.querySelector(isDesktop ? '.works-left .work-detail.is-active' : '.work_h2-wrapper.is-open');
+        if (first) syncVideo(first, true);
+      },
+    });
+
     // ── Desktop (≥1025px): pins + ativação por scroll + scramble do ano ──
     // gsap.matchMedia limpa os ScrollTriggers automaticamente ao sair do range,
     // evitando pins órfãos no mobile / ao redimensionar.
@@ -605,6 +713,7 @@ const displayYear = works[0]?.year ?? "2025";
       function activateWork(index: number): void {
         workDetails.forEach((detail: HTMLElement, i: number) => {
           detail.classList.toggle('is-active', i === index);
+          syncVideo(detail, i === index);
         });
 
         workTitles.forEach((title: HTMLElement, i: number) => {
@@ -655,6 +764,7 @@ const displayYear = works[0]?.year ?? "2025";
           wrapper.classList.add('is-open');
           btn.setAttribute('aria-expanded', 'true');
         }
+        mobileWrappers.forEach((w) => syncVideo(w, w.classList.contains('is-open')));
       });
     });
   }

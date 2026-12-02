@@ -52,6 +52,15 @@ const projects = defineCollection({
       .regex(/^#([0-9A-Fa-f]{3}|[0-9A-Fa-f]{6})$/)
       .optional(),
 
+    /** Onde o projeto foi feito (ex: "Carthagos", "Independent", "In-house") */
+    studio: z.string().optional(),
+
+    /** "offline": o site esteve no ar e saiu; o card mostra "No longer live" em vez do link */
+    status: z.enum(['live', 'offline']).default('live'),
+
+    /** Loop mudo curto do site em uso (caminho em /public), mostrado no lugar da capa */
+    video: z.string().optional(),
+
     /** Ordem de exibição (menor número = exibido primeiro) */
     order: z.number().int().default(99),
   }),

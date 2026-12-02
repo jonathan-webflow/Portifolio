@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jonathanrocha.work/sitemap-index.xml
+Sitemap: https://www.jonathanrocha.work/sitemap-index.xml

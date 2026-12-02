@@ -29,7 +29,7 @@ interface Props {
 
 const {
   title,
-  description = 'Creative developer passionate about animations and advanced AI systems. Portfolio of Jonathan Rocha — building standout digital experiences from Rio de Janeiro.',
+  description = 'Design engineer and Webflow Certified Partner in Rio de Janeiro, working remotely. Webflow, Next.js and Astro sites with GSAP motion and 3D for the web.',
   ogImage = '/og-default.jpg',
   jsonLdExtra = [],
 } = Astro.props;
@@ -37,7 +37,7 @@ const {
 const siteName = 'Jonathan Rocha';
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 const absoluteOgImage = new URL(ogImage, Astro.site).href;
-const ogImageAlt = 'Jrocha — Creative developer with a passion for animations and advanced AI systems';
+const ogImageAlt = 'Jonathan Rocha — Design Engineer · Webflow Certified Partner';
 ---
 
 <!doctype html>
@@ -88,7 +88,7 @@ const ogImageAlt = 'Jrocha — Creative developer with a passion for animations 
           "@id": `${Astro.site}#person`,
           "name": "Jonathan Rocha",
           "alternateName": "Jrocha",
-          "jobTitle": "Creative Developer",
+          "jobTitle": "Design Engineer",
           "description": description,
           "url": Astro.site,
           "image": absoluteOgImage,
@@ -104,7 +104,7 @@ const ogImageAlt = 'Jrocha — Creative developer with a passion for animations 
           "@type": "WebSite",
           "@id": `${Astro.site}#website`,
           "url": Astro.site,
-          "name": `${siteName} — Creative Developer`,
+          "name": `${siteName} — Design Engineer`,
           "description": description,
           "inLanguage": "en-US",
           "author": { "@id": `${Astro.site}#person` }
@@ -150,27 +150,27 @@ const ogImageAlt = 'Jrocha — Creative developer with a passion for animations 
          Usar defer para não bloquear o parser HTML
          ============================================================ -->
     <script
-      src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"
+      src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"
       defer
     ></script>
     <script
-      src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"
+      src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"
       defer
     ></script>
     <script
-      src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollSmoother.min.js"
+      src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollSmoother.min.js"
       defer
     ></script>
     <script
-      src="https://cdn.jsdelivr.net/npm/gsap@3/dist/CustomEase.min.js"
+      src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/CustomEase.min.js"
       defer
     ></script>
     <script
-      src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrambleTextPlugin.min.js"
+      src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrambleTextPlugin.min.js"
       defer
     ></script>
     <script
-      src="https://cdn.jsdelivr.net/npm/gsap@3/dist/SplitText.min.js"
+      src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js"
       defer
     ></script>
 

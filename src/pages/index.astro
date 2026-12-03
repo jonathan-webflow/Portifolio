@@ -17,8 +17,8 @@ const projectSchema = buildProjectSchema(projectEntries, Astro.site!);
 ---
 
 <Layout
-  title="Jonathan Rocha — Creative Developer | Digital Experiences"
-  description="Creative developer passionate about animations and advanced AI systems. Portfolio of Jonathan Rocha — building standout digital experiences from Rio de Janeiro."
+  title="Jonathan Rocha — Design Engineer · Webflow Certified Partner"
+  description="Design engineer and Webflow Certified Partner in Rio de Janeiro, working remotely. Webflow, Next.js and Astro sites with GSAP motion and 3D for the web."
   jsonLdExtra={projectSchema}
 >
 
@@ -38,6 +38,8 @@ const projectSchema = buildProjectSchema(projectEntries, Astro.site!);
 
   <ContactSection
     copyrightName="Jonathan Rocha"
+    email={profileLinks.email}
+    cv={profileLinks.cv}
     calLink={profileLinks.cal}
     github={profileLinks.github}
     instagram={profileLinks.instagram}

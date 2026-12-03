@@ -2,12 +2,14 @@
 title: "BioBlanks"
 client: "BioBlanks"
 year: 2025
-role: "UI Design & Webflow Development"
-coverImage: "/projects/bioblanks/cover.png"
-description: "UI design and Webflow development for a sustainable apparel brand, featuring custom animations and an interactive product catalog."
-tags: ["UI Design", "Webflow Development"]
+role: "Creative Developer"
+coverImage: "/projects/bioblanks/cover.webp"
+description: "As BioBlanks' in-house Creative Developer: the Webflow site of a sustainable apparel brand, with GSAP animations, custom JavaScript interactions and an interactive product catalog."
+tags: ["Webflow", "GSAP", "Lenis", "Swiper"]
 industries: ["Fashion", "Sustainability"]
 url: "https://www.bioblanks.com/"
 featured: true
-order: 5
+order: 7
+studio: "In-house"
+video: "/videos/works/bioblanks.mp4"
 ---

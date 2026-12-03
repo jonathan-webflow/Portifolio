@@ -2,12 +2,14 @@
 title: "MTI Prevair"
 client: "Monitored Therapeutics Inc."
 year: 2026
-role: "Webflow Development"
-coverImage: "/projects/mti-prevair/cover.png"
-description: "FDA-cleared respiratory platform uniting validated testing, real-time clinical guidance, and home monitoring — built in Webflow for clinicians, health systems, and clinical trials."
-tags: ["Webflow Development", "Digital Experiences"]
+role: "Development"
+coverImage: "/projects/mti-prevair/cover.webp"
+description: "Built in Webflow at Carthagos for an FDA-cleared respiratory platform that unites validated testing, real-time clinical guidance and home monitoring for clinicians, health systems and clinical trials."
+tags: ["Webflow", "GSAP", "Lenis", "Swiper"]
 industries: ["HealthTech", "MedTech"]
 url: "https://www.monitoredrx.com/"
 featured: true
-order: 6
+order: 8
+studio: "Carthagos"
+video: "/videos/works/mti-prevair.mp4"
 ---

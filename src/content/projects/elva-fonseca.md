@@ -3,12 +3,14 @@ title: "Elva Fonseca"
 client: "Elva Fonseca Foundation"
 year: 2026
 role: "Front-end Development"
-coverImage: "/projects/elva-fonseca/cover.png"
-description: "A purpose-driven digital experience built with Astro, designed to communicate the foundation’s social impact through an accessible, engaging, and emotionally driven interface."
-tags: ["Astro Development", "Front-end Development", "Interaction Design", "Responsive Development"]
+coverImage: "/projects/elva-fonseca/cover.webp"
+description: "Built with Astro at Carthagos for a nonprofit foundation: an accessible, engaging site that communicates its social impact."
+tags: ["Astro", "Front-end Development", "Responsive Development"]
 industries: ["Nonprofit", "Social Impact"]
 url: "https://www.elvafonseca.org/"
 featured: true
 draft: false
-order: 7
+order: 11
+studio: "Carthagos"
+video: "/videos/works/elva-fonseca.mp4"
 ---

@@ -5,7 +5,7 @@ import sitemap from '@astrojs/sitemap';
 // https://astro.build/config
 export default defineConfig({
   output: 'static',
-  site: 'https://jonathanrocha.work',
+  site: 'https://www.jonathanrocha.work',
   integrations: [sitemap()],
   compressHTML: true,
   build: {

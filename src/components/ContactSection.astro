@@ -1,5 +1,7 @@
 ---
 interface Props {
+  email?: string;
+  cv?: string;
   calLink?: string;
   github?: string;
   instagram?: string;
@@ -9,6 +11,8 @@ interface Props {
 }
 
 const {
+  email,
+  cv,
   calLink,
   github,
   instagram,
@@ -23,6 +27,8 @@ const isValidHref = (href?: string): href is string =>
   Boolean(href && href !== '#');
 
 const socials = [
+  { label: 'Email', href: email },
+  { label: 'CV', href: cv },
   { label: 'Book a call', href: calLink },
   { label: 'GitHub', href: github },
   { label: 'Instagram', href: instagram },
@@ -166,9 +172,9 @@ const socials = [
     }
 
     const WORDS = [
-      'Creative','Developer','Available','Webflow','Design',
-      'Build','Shopify','Motion','Studio','Partner',
-      'Expert','Interface','Code','Visual','Craft','Digital','Freelance','2026',
+      'Design','Engineer','Remote','Webflow','Next.js',
+      'Build','Shopify','Motion','GSAP','Partner',
+      'Certified','Interface','Code','Astro','Craft','Digital','Three.js','2026',
     ];
 
     const SPRING_K             = 0.025;
@@ -481,7 +487,8 @@ const socials = [
   /* ── Social links ───────────────────────────────────── */
   .contact-section__social {
     position: absolute;
-    top: var(--space-md);
+    /* abaixo do botão de menu fixo (canto superior direito), que cobria o primeiro link */
+    top: calc(var(--space-md) + 3rem);
     right: var(--container-padding);
     display: flex;
     flex-direction: column;

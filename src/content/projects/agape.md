@@ -2,12 +2,14 @@
 title: "Agape"
 client: "Agape Transport"
 year: 2025
-role: "Webflow Development & Interaction Design"
-coverImage: "/projects/agape/cover.png"
-description: "Webflow development and interaction design for an ethical ride-hailing and NEMT platform in NYC, featuring cinematic scroll interactions and a purpose-driven brand experience."
-tags: ["Webflow Development", "Interaction Design"]
+role: "Development"
+coverImage: "/projects/agape/cover.webp"
+description: "Built in Webflow at Carthagos for an ethical ride-hailing and NEMT service in New York: cinematic scroll animations with GSAP and Lenis, word-by-word reveals and English and Spanish versions."
+tags: ["Webflow", "GSAP", "Lenis", "Swiper"]
 industries: ["Transportation", "HealthTech"]
-url: "https://agapeny.com/"
+url: "https://www.agapeny.com/"
 featured: true
-order: 8
+order: 1
+studio: "Carthagos"
+video: "/videos/works/agape.mp4"
 ---

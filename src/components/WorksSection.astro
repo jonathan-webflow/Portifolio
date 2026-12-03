@@ -368,6 +368,14 @@ const displayYear = works[0]?.year ?? "2025";
     height: 22.5rem;
   }
 
+  /* Os loops são gravados em 16:9: a caixa segue a mesma proporção para o site aparecer inteiro */
+  video.works-detail_img {
+    display: block;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background-color: var(--color-bg-alt);
+  }
+
   .works-detail_img.is-sm {
     border: 1px solid rgb(31, 31, 31);
   }
